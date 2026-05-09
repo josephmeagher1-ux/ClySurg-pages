@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cancel an Appointment — Clybaun Surgery</title>
+<meta name="description" content="Cancel an appointment at Clybaun Surgery so we can offer the slot to another patient who needs it.">
+<meta name="theme-color" content="#0E5C8B">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="stylesheet" href="assets/styles.css">
+<script>
+  (function(){ try { var t = localStorage.getItem("clybaun.theme"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch(e){} })();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="emergency-strip" role="region" aria-label="Emergency contact information">
+  <span><strong>Out-of-hours emergency?</strong> Call WestDoc <a href="tel:+353818360000">0818 360 000</a></span>
+  <span class="emergency-strip__divider" aria-hidden="true"></span>
+  <span>Life-threatening: dial <a href="tel:112">112</a> or <a href="tel:999">999</a></span>
+</div>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="logo" href="index.html" aria-label="Clybaun Surgery — home">
+      <img class="logo__mark" src="assets/logo.svg" alt="" width="40" height="40">
+      <span class="logo__text"><span>Clybaun Surgery</span><span class="logo__sub">Knocknacarra · Galway</span></span>
+    </a>
+    <nav class="primary-nav" aria-label="Primary">
+      <ul class="primary-nav__list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="team.html">Our Team</a></li>
+        <li><a href="fees.html">Fees</a></li>
+        <li><a href="faqs.html">FAQs</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn--primary" href="appointments.html">Book appointment</a>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open menu">
+        <span class="nav-toggle__icon"><span></span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="scrim" data-scrim aria-hidden="true"></div>
+<aside class="mobile-drawer" id="mobile-drawer" data-drawer aria-label="Mobile navigation">
+  <div class="mobile-drawer__head"><span class="logo__sub">Menu</span><button class="mobile-drawer__close" type="button" data-drawer-close aria-label="Close menu">×</button></div>
+  <ul class="mobile-drawer__list">
+    <li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="team.html">Our Team</a></li><li><a href="fees.html">Fees</a></li><li><a href="appointments.html">Appointments</a></li><li><a href="prescriptions.html">Prescriptions</a></li><li><a href="forms.html">Useful Forms</a></li><li><a href="faqs.html">FAQs</a></li><li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a class="btn btn--primary btn--block mobile-drawer__cta" href="appointments.html">Book appointment</a>
+</aside>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Cancel</span>
+      <h1>Cancel an appointment in seconds.</h1>
+      <p class="lead">If you let us know in time, we can offer your slot to another patient who needs it. Thank you.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container container--narrow">
+
+      <form class="form reveal" data-mailto="pmeagher@doctor.com" data-subject="Appointment cancellation" novalidate>
+        <div class="form__row form__row--split">
+          <div class="form__row">
+            <label for="cx-name">Your name <span class="req">*</span></label>
+            <input type="text" id="cx-name" name="Name" required autocomplete="name">
+          </div>
+          <div class="form__row">
+            <label for="cx-phone">Phone <span class="req">*</span></label>
+            <input type="tel" id="cx-phone" name="Phone" required autocomplete="tel">
+          </div>
+        </div>
+
+        <div class="form__row form__row--split">
+          <div class="form__row">
+            <label for="cx-date">Appointment date <span class="req">*</span></label>
+            <input type="date" id="cx-date" name="Appointment date" required>
+          </div>
+          <div class="form__row">
+            <label for="cx-time">Appointment time</label>
+            <input type="time" id="cx-time" name="Appointment time">
+          </div>
+        </div>
+
+        <div class="form__row">
+          <label for="cx-doc">Booked with</label>
+          <select id="cx-doc" name="Doctor / clinician">
+            <option>Not sure</option>
+            <option>Dr. Patrick Meagher</option>
+            <option>Dr. Ciara Meagher</option>
+            <option>Practice nurse</option>
+          </select>
+        </div>
+
+        <div class="form__row">
+          <label for="cx-reason">Reason for cancelling (optional)</label>
+          <textarea id="cx-reason" name="Reason" rows="3" placeholder="e.g. Feeling better; clash; no longer needed"></textarea>
+        </div>
+
+        <div class="form__row">
+          <label>
+            <input type="checkbox" name="Reschedule" value="Yes — please ring me to rebook"> I'd like reception to ring me to rebook.
+          </label>
+        </div>
+
+        <div class="form__notice">
+          We'll confirm your cancellation by phone or email. If you don't hear from us by the next working day, please ring 091 520 055 to be sure it was received.
+        </div>
+
+        <div class="form__actions">
+          <button class="btn btn--primary" type="submit">Cancel appointment</button>
+          <a class="btn btn--ghost" href="tel:+353-91-520055">Call instead</a>
+        </div>
+      </form>
+
+      <div class="notice notice--warm mt-7">
+        <h3>Why this matters</h3>
+        <p>A typical week sees a small number of patients miss appointments without notice. Even one of those slots can mean the difference between a same-day visit and a 2-day wait for somebody else. If you can't make it — please tell us.</p>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div class="site-footer__about">
+        <a class="logo" href="index.html" style="margin-bottom: var(--s-4);"><img class="logo__mark" src="assets/logo.svg" alt="" width="40" height="40"><span class="logo__text"><span>Clybaun Surgery</span><span class="logo__sub">Knocknacarra · Galway</span></span></a>
+        <p>A long-established family GP practice on Clybaun Road, Knocknacarra. Caring for medical-card and private patients across west Galway.</p>
+      </div>
+      <div><h4>Practice</h4><ul><li><a href="services.html">Services</a></li><li><a href="team.html">Our team</a></li><li><a href="fees.html">Fees</a></li><li><a href="faqs.html">FAQs</a></li><li><a href="contact.html">Contact &amp; directions</a></li></ul></div>
+      <div><h4>Patient services</h4><ul><li><a href="appointments.html">Book appointment</a></li><li><a href="prescriptions.html">Repeat prescriptions</a></li><li><a href="cancel.html">Cancel appointment</a></li><li><a href="forms.html">Useful forms</a></li></ul></div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© <span data-year>2026</span> Clybaun Surgery. All rights reserved.</span>
+      <span><a href="privacy.html">Privacy</a> · <a href="cookies.html">Cookies</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/main.js" defer></script>
+</body>
+</html>

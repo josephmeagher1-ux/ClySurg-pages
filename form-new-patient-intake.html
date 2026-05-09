@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>New Patient Intake Form — Clybaun Surgery</title>
+<meta name="description" content="Printable new patient intake form for Clybaun Surgery.">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<main id="main">
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Clybaun Surgery form</span>
+      <h1>New patient intake form.</h1>
+      <p class="lead">Complete this form before your first appointment so your GP has a clear starting history.</p>
+      <p class="mt-4"><a class="btn btn--ghost" href="#" onclick="window.print(); return false;">Print this form</a> <a class="btn btn--primary" href="forms.html">Back to useful forms</a></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container container--narrow">
+      <form class="form" aria-label="New patient intake form">
+        <div class="form__row form__row--split">
+          <div class="form__row">
+            <label for="np-name">Full name</label>
+            <input id="np-name" type="text">
+          </div>
+          <div class="form__row">
+            <label for="np-dob">Date of birth</label>
+            <input id="np-dob" type="text" placeholder="DD/MM/YYYY">
+          </div>
+        </div>
+
+        <div class="form__row form__row--split">
+          <div class="form__row">
+            <label for="np-pps">PPS number</label>
+            <input id="np-pps" type="text">
+          </div>
+          <div class="form__row">
+            <label for="np-phone">Phone number</label>
+            <input id="np-phone" type="text">
+          </div>
+        </div>
+
+        <div class="form__row">
+          <label for="np-address">Address and Eircode</label>
+          <textarea id="np-address"></textarea>
+        </div>
+
+        <div class="form__row">
+          <label for="np-prev-gp">Previous GP and prior records source</label>
+          <textarea id="np-prev-gp"></textarea>
+        </div>
+
+        <div class="form__row">
+          <label for="np-history">Past illnesses, operations and hospital admissions</label>
+          <textarea id="np-history"></textarea>
+        </div>
+
+        <div class="form__row">
+          <label for="np-chronic">Current chronic conditions (e.g. asthma, diabetes, hypertension)</label>
+          <textarea id="np-chronic"></textarea>
+        </div>
+
+        <div class="form__row">
+          <label for="np-meds">Current medicines and regular over-the-counter products</label>
+          <textarea id="np-meds"></textarea>
+        </div>
+
+        <div class="form__row">
+          <label for="np-allergies">Drug allergies or reactions</label>
+          <textarea id="np-allergies"></textarea>
+        </div>
+
+        <div class="form__row form__row--split">
+          <div class="form__row">
+            <label for="np-nok-name">Emergency contact name</label>
+            <input id="np-nok-name" type="text">
+          </div>
+          <div class="form__row">
+            <label for="np-nok-phone">Emergency contact phone</label>
+            <input id="np-nok-phone" type="text">
+          </div>
+        </div>
+
+        <div class="form__row">
+          <label for="np-family-history">Family history (heart disease, stroke, diabetes, cancers)</label>
+          <textarea id="np-family-history"></textarea>
+        </div>
+
+        <p class="form__hint">Practice-owned template informed by common Irish GP intake requirements.</p>
+      </form>
+    </div>
+  </section>
+</main>
+</body>
+</html>

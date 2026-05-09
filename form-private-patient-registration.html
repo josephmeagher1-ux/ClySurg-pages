@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Private Patient Registration Form — Clybaun Surgery</title>
+<meta name="description" content="Printable private patient registration form for Clybaun Surgery, Knocknacarra, Galway.">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<main id="main">
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Clybaun Surgery form</span>
+      <h1>Private patient registration form.</h1>
+      <p class="lead">Complete this form to request registration as a private patient. Please bring photo ID and proof of address to your first appointment.</p>
+      <p class="mt-4"><a class="btn btn--ghost" href="#" onclick="window.print(); return false;">Print this form</a> <a class="btn btn--primary" href="forms.html">Back to useful forms</a></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container container--narrow">
+      <form class="form" aria-label="Private patient registration form">
+        <div class="form__notice">For adults and children registering as private patients with Clybaun Surgery.</div>
+
+        <div class="form__row form__row--split">
+          <div class="form__row">
+            <label for="pp-first-name">First name</label>
+            <input id="pp-first-name" type="text">
+          </div>
+          <div class="form__row">
+            <label for="pp-surname">Surname</label>
+            <input id="pp-surname" type="text">
+          </div>
+        </div>
+
+        <div class="form__row form__row--split">
+          <div class="form__row">
+            <label for="pp-dob">Date of birth</label>
+            <input id="pp-dob" type="text" placeholder="DD/MM/YYYY">
+          </div>
+          <div class="form__row">
+            <label for="pp-pps">PPS number (if available)</label>
+            <input id="pp-pps" type="text">
+          </div>
+        </div>
+
+        <div class="form__row">
+          <label for="pp-address">Home address</label>
+          <textarea id="pp-address"></textarea>
+        </div>
+
+        <div class="form__row form__row--split">
+          <div class="form__row">
+            <label for="pp-mobile">Mobile number</label>
+            <input id="pp-mobile" type="text">
+          </div>
+          <div class="form__row">
+            <label for="pp-email">Email address</label>
+            <input id="pp-email" type="text">
+          </div>
+        </div>
+
+        <div class="form__row">
+          <label for="pp-prev-gp">Previous GP name and address</label>
+          <textarea id="pp-prev-gp"></textarea>
+        </div>
+
+        <div class="form__row">
+          <label for="pp-medical-history">Relevant medical history (ongoing conditions, operations, admissions)</label>
+          <textarea id="pp-medical-history"></textarea>
+        </div>
+
+        <div class="form__row">
+          <label for="pp-medications">Current medicines and dosages</label>
+          <textarea id="pp-medications"></textarea>
+        </div>
+
+        <div class="form__row">
+          <label for="pp-allergies">Allergies or adverse reactions</label>
+          <textarea id="pp-allergies"></textarea>
+        </div>
+
+        <div class="form__row form__row--split">
+          <div class="form__row">
+            <label for="pp-nok-name">Next of kin name</label>
+            <input id="pp-nok-name" type="text">
+          </div>
+          <div class="form__row">
+            <label for="pp-nok-phone">Next of kin phone</label>
+            <input id="pp-nok-phone" type="text">
+          </div>
+        </div>
+
+        <div class="form__row">
+          <label for="pp-consent">Consent and notes</label>
+          <textarea id="pp-consent" placeholder="I confirm the information provided is accurate and I consent to this information being used for my care and administration."></textarea>
+        </div>
+
+        <p class="form__hint">Practice-inspired template based on common Irish GP registration information requirements.</p>
+      </form>
+    </div>
+  </section>
+</main>
+</body>
+</html>
